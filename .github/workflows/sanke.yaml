@@ -28,7 +28,6 @@
 
 ### `01 // SYSTEM_MANIFEST.YAML`
 
-```yaml
 profile:
   name: "Chirag Gupta"
   base: "Jaipur, India (Open to Remote & Relocation)"
@@ -44,13 +43,11 @@ engineering_focus:
 core_principle: >
   "Never trust blind LLM outputs in production—pair neural reasoning with
    deterministic fallbacks, strict guardrails, and sub-second API architecture."
-```
 
 ---
 
 ### `02 // LIVE_ARCHITECTURE_BLUEPRINT`
 
-```mermaid
 graph LR
     Client([Client / Multi-Tenant App]) -->|OAuth2 / JWT + Rate Limit| Gateway[FastAPI Async Gateway]
     Gateway -->|Low-Latency CRUD| DB[(PostgreSQL / MongoDB)]
