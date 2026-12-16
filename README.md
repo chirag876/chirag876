@@ -1,454 +1,150 @@
+<!-- Top Animated Terminal Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00D4FF&height=220&section=header&text=Chirag%20Gupta&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%7C%20Python%20%7C%20Building%20Reliable%20Systems&descAlignY=58&descSize=17" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090d16,50:111827,100:0f172a&height=180&section=header&text=CHIRAG%20GUPTA&fontSize=48&fontColor=38bdf8&animation=fadeIn&fontAlignY=42&desc=Python%20Backend%20Architect%20%7C%20GenAI%20%26%20RAG%20Systems%20%7C%20Cloud-Native%20ETL&descAlignY=68&descSize=16&descColor=94a3b8" width="100%"/>
+</div>
+
+<!-- Live Typing Terminal Prompt -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=10B981&background=090D16&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=75&lines=%24+whoami+%E2%86%92+Backend+%26+GenAI+Engineer+(3.2%2B+Yrs+%7C+Immediate+Joiner);%24+stack+--core+%E2%86%92+FastAPI+%7C+LangGraph+%7C+ChromaDB+%7C+GCP+Pub%2FSub+%7C+AWS" alt="Terminal Typing" />
 </div>
 
 <br/>
 
+<!-- Social & Quick Recruiter Action Bar -->
 <div align="center">
-
-### Hey, I'm Chirag
-
-**Backend Engineer · Python · APIs · Microservices · Cloud**
-
-Building scalable backend systems, high-performance APIs, and cloud-native data pipelines with a focus on **reliability, clean architecture, and real-world performance**.
-
+  <a href="https://linkedin.com/in/chiraggupta1706" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect_Now-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:chirag1706gupta@gmail.com">
+    <img src="https://img.shields.io/badge/Email-chirag1706gupta%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Availability-Immediate_Joiner-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" />
+  <img src="https://komarev.com/ghpvc/?username=chirag876&label=Profile+Visits&color=38bdf8&style=for-the-badge" />
 </div>
 
 <br/>
 
-<div align="center">
+---
 
-[![Years](https://img.shields.io/badge/Experience-3.2%2B%20Years-6C63FF?style=for-the-badge)](https://github.com/chirag876)
-[![Focus](https://img.shields.io/badge/Focus-Backend%20Engineering-00D4FF?style=for-the-badge)](https://github.com/chirag876)
-[![Status](https://img.shields.io/badge/Availability-Immediate-2EA44F?style=for-the-badge)](https://github.com/chirag876)
+### `01 // SYSTEM_MANIFEST.YAML`
 
-</div>
+```yaml
+profile:
+  name: "Chirag Gupta"
+  base: "Jaipur, India (Open to Remote & Relocation)"
+  experience: "3.2+ Years in Production Backend, Cloud ETL & AI Systems"
+  status: "ACTIVE // Immediate Joiner"
+
+engineering_focus:
+  - "High-Throughput Async Microservices (FastAPI, Asyncio, Redis, Celery)"
+  - "Production RAG & Agentic Workflows (LangGraph, ChromaDB, Hybrid Search, RAGAS)"
+  - "Serverless Event-Driven Data Pipelines (GCP Cloud Functions, Pub/Sub, BigQuery)"
+  - "Multi-Tenant Security & Architecture (OAuth 2.0, JWT, RBAC, CQRS, Rate Limiting)"
+
+core_principle: >
+  "Never trust blind LLM outputs in production—pair neural reasoning with
+   deterministic fallbacks, strict guardrails, and sub-second API architecture."
+```
 
 ---
 
-## About Me
+### `02 // LIVE_ARCHITECTURE_BLUEPRINT`
 
-I'm a **Backend Engineer with 3.2 years of experience** building scalable backend systems using **Python, FastAPI, Flask, and Django**.
+```mermaid
+graph LR
+    Client([Client / Multi-Tenant App]) -->|OAuth2 / JWT + Rate Limit| Gateway[FastAPI Async Gateway]
+    Gateway -->|Low-Latency CRUD| DB[(PostgreSQL / MongoDB)]
+    Gateway -->|Cache & Event Bus| Bus[(Redis / GCP Pub-Sub)]
+    Gateway -->|AI Orchestration| Agent{LangGraph / RAG Engine}
+    Agent -->|Hybrid Search + Rerank| Vec[(ChromaDB Vector Store)]
+    Agent -->|Guardrails + Fallback| LLM[Gemini / Groq / OpenAI]
+    Bus -->|Async ETL Workers| Lake[(BigQuery / AWS S3)]
 
-My work spans **REST APIs, microservices, real-time systems, database-driven applications, and event-driven ETL pipelines** across cloud-native environments.
-
-I've worked on systems supporting **10K+ active users**, achieving **sub-200ms response times** and **99.9% uptime**, while also building cloud-based data pipelines using **GCP, BigQuery, Pub/Sub, and Asyncio**.
-
-* Backend-focused Python Engineer
-* Experienced with scalable APIs and microservices
-* Hands-on with cloud-native and event-driven systems
-* Strong focus on performance, reliability, and maintainable architecture
-* Based in **Jaipur, India**
+    style Gateway fill:#0284c7,stroke:#38bdf8,stroke-width:2px,color:#ffffff
+    style Agent fill:#6d28d9,stroke:#a78bfa,stroke-width:2px,color:#ffffff
+    style Bus fill:#059669,stroke:#34d399,stroke-width:2px,color:#ffffff
+```
 
 ---
 
-## Tech Stack
+### `03 // PRODUCTION_SYSTEMS_&_AI_BUILDS`
 
 <table>
-<tr>
-
-<!-- ==================== BACKEND ==================== -->
-<td valign="top" width="33%">
-
-<h3>Backend Engineering</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python" width="44" title="Python" />
-  <img src="https://skillicons.dev/icons?i=fastapi" width="44" title="FastAPI" />
-  <img src="https://skillicons.dev/icons?i=flask" width="44" title="Flask" />
-  <img src="https://skillicons.dev/icons?i=django" width="44" title="Django" />
-</p>
-
-<p>
-  <img src="https://cdn.simpleicons.org/pydantic/E92063" width="44" title="Pydantic" />
-  <img src="https://cdn.simpleicons.org/sqlalchemy/D71F00" width="44" title="SQLAlchemy" />
-</p>
-
-<p>
-  <code>Python</code> · <code>FastAPI</code> · <code>Flask</code> · <code>Django</code>
-</p>
-
-<p>
-  <code>Pydantic</code> · <code>SQLAlchemy</code> · <code>Asyncio</code>
-</p>
-
-<p>
-  <code>RESTful APIs</code> · <code>Microservices</code>
-</p>
-
-</td>
-
-
-<!-- ==================== DATABASES ==================== -->
-<td valign="top" width="33%">
-
-<h3>Databases & Data</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb" width="44" title="MongoDB" />
-  <img src="https://skillicons.dev/icons?i=mysql" width="44" title="MySQL" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="30" title="SQL Server" />
-</p>
-
-<p>
-  <img src="https://cdn.simpleicons.org/googlebigquery/669DF6" width="44" title="Google BigQuery" />
-  <img src="https://cdn.simpleicons.org/pandas/150458" width="44" title="Pandas" />
-  <img src="https://skillicons.dev/icons?i=numpy" width="44" title="NumPy" />
-</p>
-
-<p>
-  <code>MongoDB</code> · <code>MySQL</code> · <code>SQL Server</code>
-</p>
-
-<p>
-  <code>Google BigQuery</code> · <code>Pandas</code> · <code>NumPy</code>
-</p>
-
-<p>
-  <code>Event-Driven ETL</code>
-</p>
-
-</td>
-
-
-<!-- ==================== CLOUD ==================== -->
-<td valign="top" width="33%">
-
-<h3>Cloud & Infrastructure</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=gcp" width="44" title="Google Cloud Platform" />
-  <img src="https://skillicons.dev/icons?i=aws" width="44" title="AWS" />
-  <img src="https://skillicons.dev/icons?i=docker" width="44" title="Docker" />
-</p>
-
-<p>
-  <code>GCP</code> · <code>AWS</code> · <code>Docker</code>
-</p>
-
-<p>
-  <code>Cloud Functions</code> · <code>Pub/Sub</code> · <code>BigQuery</code>
-</p>
-
-<p>
-  <code>AWS S3</code> · <code>AWS EC2</code>
-</p>
-
-</td>
-
-</tr>
-
-
-<tr>
-
-<!-- ==================== ARCHITECTURE ==================== -->
-<td valign="top" width="33%">
-
-<h3>Architecture & Engineering</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/CQRS-6C63FF?style=for-the-badge&labelColor=161B22" height="28" />
-  <img src="https://img.shields.io/badge/OAuth%202.0-00D4FF?style=for-the-badge&labelColor=161B22" height="28" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Microservices-8B5CF6?style=for-the-badge&labelColor=161B22" height="28" />
-</p>
-
-<p>
-  <code>CQRS</code> · <code>OAuth 2.0</code>
-</p>
-
-<p>
-  <code>Multi-Tenant Architecture</code>
-</p>
-
-<p>
-  <code>Event-Driven ETL</code> · <code>RESTful APIs</code>
-</p>
-
-</td>
-
-
-<!-- ==================== TOOLS ==================== -->
-<td valign="top" width="33%">
-
-<h3>Developer Tools</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postman" width="44" title="Postman" />
-  <img src="https://cdn.simpleicons.org/swagger/85EA2D" width="44" title="Swagger" />
-  <img src="https://skillicons.dev/icons?i=git" width="44" title="Git" />
-  <img src="https://skillicons.dev/icons?i=github" width="44" title="GitHub" />
-</p>
-
-<p>
-  <code>Postman</code> · <code>Swagger</code>
-</p>
-
-<p>
-  <code>Git</code> · <code>GitHub</code>
-</p>
-
-</td>
-
-
-<!-- ==================== ANALYTICS ==================== -->
-<td valign="top" width="33%">
-
-<h3>Analytics & BI</h3>
-
-<p>
-  <img
-    src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"
-    height="30"
-    title="Power BI"
-  />
-</p>
-
-<p>
-  <img
-    src="https://img.shields.io/badge/Qlik%20Sense-009848?style=for-the-badge&logo=qlik&logoColor=white"
-    height="30"
-    title="Qlik Sense"
-  />
-</p>
-
-<p>
-  <code>Power BI</code> · <code>Qlik Sense</code>
-</p>
-
-</td>
-
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/chirag876/EduLens-AI">EduLens-AI — Hybrid RAG Engine</a></h3>
+      <p><code>FastAPI</code> <code>ChromaDB</code> <code>Groq</code> <code>Sentence-Transformers</code> <code>PyMuPDF</code></p>
+      <ul>
+        <li><b>400+ Page Scale:</b> Automated content-hash deduplication, page-level semantic chunking, and batched dense embeddings.</li>
+        <li><b>Zero-Hallucination Citations:</b> Maps every LLM response back to exact document page numbers.</li>
+        <li><b>3-Tier Guardrails:</b> Relevance thresholding, harmful content filtering, and student grade-level response adaptation.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📄 <a href="https://github.com/chirag876/SmartPDF">SmartPDF — Hybrid Extraction API</a></h3>
+      <p><code>Python</code> <code>FastAPI</code> <code>Gemini API</code> <code>Pandas</code> <code>Camelot</code></p>
+      <ul>
+        <li><b>Dual-Engine Parsing:</b> Resolves standard tables via rule-based spatial parsing and routes complex multi-column invoices to Gemini LLMs.</li>
+        <li><b>Deterministic Fallbacks:</b> Schema & confidence validation prevents silent parsing failures on irregular layouts.</li>
+        <li><b>Clean Payloads:</b> Automated Pandas normalization exporting structured JSON/CSV via REST APIs.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ Serverless Event-Driven ETL Pipeline</h3>
+      <p><code>GCP Cloud Functions</code> <code>Pub/Sub</code> <code>BigQuery</code> <code>Asyncio</code> <code>MySQL</code></p>
+      <ul>
+        <li><b>Concurrent Migrations:</b> Architected event-driven BigQuery ingestion pipelines with dynamic schema adaptation.</li>
+        <li><b>Fault Tolerance:</b> MySQL metadata state tracking, automated retry queues, service-account auth, and structured error auditing.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 Scalable EdTech Assessment & Exam Core</h3>
+      <p><code>FastAPI</code> <code>MongoDB</code> <code>AWS S3</code> <code>Zoom OAuth 2.0</code> <code>Docker</code></p>
+      <ul>
+        <li><b>Assessment Engine:</b> Multi-format timed exams, configurable scoring rubrics, and automated result publishing.</li>
+        <li><b>Workflow Automation:</b> IST time-window exam validation, dynamic PDF admit card generation, and Zoom OAuth session conflict detection.</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
 ---
 
-## Work Experience
+### `04 // TECH_ARSENAL`
 
-### Edufusion Tech
-
-**Backend Engineer** · `Sept 2025 – May 2026`
-`FastAPI · MongoDB · AWS S3 · Zoom OAuth · Docker`
-`Jaipur, Rajasthan`
-
-* Engineered a scalable **Digital Assessment & Submission Platform** with multi-modal evaluation logic and automated scoring, optimizing MongoDB queries from **O(N²) to O(N)** for **10K+ active students** with **sub-200ms response times**.
-* Architected an enterprise-grade **Real-Time Classroom System** featuring multi-tenant scheduling and clash detection, maintaining **99.9% uptime** across **1,000+ daily meetings**.
-* Designed an **Exam Registration Workflow** using dynamic IST time-window validation and aggregation pipelines, reducing **registration errors by 60%** and **support ticket load by 80%**.
+| Layer | Production Stack |
+| :--- | :--- |
+| **Backend & Async** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django_DRF-092E20?style=flat-square&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) `Asyncio` `Celery` `WebSockets` `Pydantic` `SQLAlchemy` `Alembic` |
+| **GenAI & Vector Search** | ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) `LangChain` `LangGraph` `ChromaDB` `Groq` `Sentence-Transformers` `Hybrid Search` `Reranking` `RAGAS` |
+| **Databases & Big Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white) `Indexing & Query Tuning` |
+| **Cloud, DevOps & Auth** | ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) `OAuth 2.0` `JWT` `RBAC` `CQRS` `Pytest` |
 
 ---
 
-### D3V Technology Solutions
-
-**Associate Cloud Native SDE** · `April 2025 – June 2025`
-`Python · GCP Cloud Functions · Pub/Sub · BigQuery · Asyncio · MySQL`
-`Jaipur, Rajasthan`
-
-* Architected a **cloud-native, event-driven ETL pipeline** using Asyncio and GCP Pub/Sub for cross-environment BigQuery migrations, dynamic schema adaptation, and concurrent data processing.
-* Implemented **MySQL-backed pipeline metadata tracking and execution logging** with automated retry mechanisms, service account authentication, and structured error auditing.
-
----
-
-### Spectral Tech AI
-
-**Software Engineer** · `Jan 2023 – March 2025`
-`Python · Django · Flask · Azure · RESTful APIs · CQRS · NLP · SQL`
-`Jaipur, Rajasthan`
-
-* Developed microservices for a **Python (Flask)-based CRM and time-tracking system** using the **CQRS pattern and RESTful APIs**, providing real-time executive analytics on leads and resource utilization.
-* Architected a full-stack **Django POC (WhiteSpace Admin)** for real-time collaborative whiteboarding, incorporating session management, non-transferable host permissions, and dynamic PDF/image export.
-* Engineered **Azure Data Pipelines** and custom Python automation utilities for modular ETL across distributed systems, alongside **LLM prompt pipelines for insurance data extraction**.
-
----
-## Beyond the Code
-
-<table>
-<tr>
-
-<!-- MUSIC -->
-<td valign="top" width="33%">
-
-<h3>Music</h3>
-
-<p>
-  <img
-    src="https://api.iconify.design/mdi/music-note.svg?color=%236C63FF"
-    width="48"
-    height="48"
-    title="Music"
-  />
-</p>
-
-I enjoy exploring **Hindi & Punjabi music** from familiar classics to discovering new tracks.
-
-</td>
-
-
-<!-- CINEMA -->
-<td valign="top" width="33%">
-
-<h3>Cinema</h3>
-
-<p>
-  <img
-    src="https://api.iconify.design/mdi/movie-open.svg?color=%23FF6B6B"
-    width="48"
-    height="48"
-    title="Cinema"
-  />
-</p>
-
-A big fan of **Bollywood movies**, with **Horror** being my favourite genre.
-
-</td>
-
-
-<!-- AVIATION -->
-<td valign="top" width="33%">
-
-<h3>Aviation</h3>
-
-<p>
-  <img
-    src="https://api.iconify.design/mdi/airplane.svg?color=%2300D4FF"
-    width="48"
-    height="48"
-    title="Aviation"
-  />
-</p>
-
-Interested in **aviation as a whole**, especially aviation incidents, investigations, and understanding what went wrong.
-
-</td>
-
-</tr>
-
-<tr>
-
-<!-- MYSTERIES -->
-<td valign="top" width="33%">
-
-<h3>Mysteries</h3>
-
-<p>
-  <img
-    src="https://api.iconify.design/mdi/magnify.svg?color=%23A855F7"
-    width="48"
-    height="48"
-    title="Mysteries"
-  />
-</p>
-
-I enjoy exploring **mysteries, unexplained stories, and fascinating archaeological discoveries**.
-
-</td>
-
-
-<!-- HISTORY -->
-<td valign="top" width="33%">
-
-<h3>History</h3>
-
-<p>
-  <img
-    src="https://api.iconify.design/mdi/bank.svg?color=%238B5CF6"
-    width="48"
-    height="48"
-    title="History"
-  />
-</p>
-
-Curious about **historical events, civilizations, archaeology, and the stories behind them**.
-
-</td>
-
-
-<!-- DOCUMENTARIES -->
-<td valign="top" width="33%">
-
-<h3>Documentaries</h3>
-
-<p>
-  <img
-    src="https://api.iconify.design/mdi/video-outline.svg?color=%2300D4FF"
-    width="48"
-    height="48"
-    title="Documentaries"
-  />
-</p>
-
-I especially enjoy **historical and investigative documentaries** that dive deep into events, discoveries, and real-world stories.
-
-</td>
-
-</tr>
-</table>
-
----
-
-## Let's Connect
+### `05 // TELEMETRY_&_GITHUB_METRICS`
 
 <div align="center">
-
-<table width="65%">
-<tr>
-
-<td align="center" valign="middle" width="50%">
-
-<a href="mailto:chirag1706gupta@gmail.com">
-  <img
-    src="https://img.icons8.com/fluency/96/gmail-new.png"
-    width="52"
-    height="52"
-    alt="Email"
-  />
-</a>
-
-<br/>
-
-<strong>Email</strong>
-
-<br/><br/>
-
-<a href="mailto:chirag1706gupta@gmail.com">
-  <code>chirag1706gupta@gmail.com</code>
-</a>
-
-</td>
-
-<td align="center" valign="middle" width="50%">
-
-<a href="https://linkedin.com/in/chiraggupta1706">
-  <img
-    src="https://img.icons8.com/color/96/linkedin.png"
-    width="52"
-    height="52"
-    alt="LinkedIn"
-  />
-</a>
-
-<br/>
-
-<strong>LinkedIn</strong>
-
-<br/><br/>
-
-<a href="https://linkedin.com/in/chiraggupta1706">
-  <code>chiraggupta1706</code>
-</a>
-
-</td>
-
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-
-`Always building. Always learning.`
-
+  <img src="https://github-profile-trophy.vercel.app/?username=chirag876&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" width="95%" />
 </div>
 
+<br/>
+
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=chirag876&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090d16&title_color=38bdf8&icon_color=10b981&text_color=e2e8f0" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chirag876&layout=compact&theme=tokyonight&hide_border=true&bg_color=090d16&title_color=38bdf8&text_color=e2e8f0" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chirag876&theme=tokyonight&hide_border=true&background=090d16&ring=38bdf8&fire=10b981&currStreakLabel=38bdf8" />
+</div>
+
+<!-- Snake Contribution Animation (Powered by .github/workflows/snake.yml) -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/chirag876/chirag876/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:111827,100:090d16&height=70&section=footer" width="100%"/>
 </div>
