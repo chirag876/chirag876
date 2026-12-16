@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310">
+  <rect x="10" y="10" width="432" height="140" rx="12" fill="#0b1220" stroke="#7c3aed" stroke-width="1.8" />
+  <text x="26" y="37" fill="#c084fc" font-family="sans-serif" font-size="16" font-weight="bold">EduLens-AI // Hybrid RAG Engine</text>
+  <text x="325" y="37" fill="#f8fafc" font-family="monospace" font-size="18" font-weight="bold">400+ Pages</text>
+  <text x="26" y="64" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- Page-level chunking, hash deduplication &amp; batch embeddings</text>
+  <text x="26" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- Grounded answers with exact page citations &amp; 3-tier guardrails</text>
+  <text x="26" y="108" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- Relevance scoring + harmful content filter + grade-level tuning</text>
+  <text x="26" y="133" fill="#94a3b8" font-family="monospace" font-size="11">FastAPI  |  ChromaDB  |  Groq  |  Sentence-Transformers  |  PyMuPDF</text>
+
+  <rect x="458" y="10" width="432" height="140" rx="12" fill="#0b1220" stroke="#0284c7" stroke-width="1.8" />
+  <text x="474" y="37" fill="#38bdf8" font-family="sans-serif" font-size="16" font-weight="bold">SmartPDF // Hybrid Extraction API</text>
+  <text x="765" y="37" fill="#f8fafc" font-family="monospace" font-size="18" font-weight="bold">2-Tier Flow</text>
+  <text x="474" y="64" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- Rule-based spatial table parsing + Gemini LLM fallback</text>
+  <text x="474" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- Handles complex multi-column invoices &amp; non-standard layouts</text>
+  <text x="474" y="108" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- Deterministic schema validation &amp; Pandas JSON/CSV output</text>
+  <text x="474" y="133" fill="#94a3b8" font-family="monospace" font-size="11">Python  |  FastAPI  |  Gemini API  |  Pandas  |  Camelot</text>
+
+  <rect x="10" y="162" width="432" height="138" rx="12" fill="#0b1220" stroke="#059669" stroke-width="1.8" />
+  <text x="26" y="189" fill="#34d399" font-family="sans-serif" font-size="16" font-weight="bold">Serverless Event-Driven ETL</text>
+  <text x="315" y="189" fill="#f8fafc" font-family="monospace" font-size="17" font-weight="bold">Async + Pub/Sub</text>
+  <text x="26" y="216" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- Concurrent BigQuery migrations with dynamic schema adaptation</text>
+  <text x="26" y="238" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- MySQL metadata tracking, automated retries &amp; error auditing</text>
+  <text x="26" y="260" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- Service-account auth &amp; structured execution logging</text>
+  <text x="26" y="285" fill="#94a3b8" font-family="monospace" font-size="11">GCP Cloud Functions  |  Pub/Sub  |  BigQuery  |  Asyncio  |  MySQL</text>
+
+  <rect x="458" y="162" width="432" height="138" rx="12" fill="#0b1220" stroke="#d97706" stroke-width="1.8" />
+  <text x="474" y="189" fill="#fbbf24" font-family="sans-serif" font-size="16" font-weight="bold">Assessments, OAuth &amp; CQRS</text>
+  <text x="765" y="189" fill="#f8fafc" font-family="monospace" font-size="17" font-weight="bold">Production</text>
+  <text x="474" y="216" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- Timed assessments, IST exam windows &amp; PDF admit cards</text>
+  <text x="474" y="238" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- Zoom OAuth 2.0 scheduling with session conflict detection</text>
+  <text x="474" y="260" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">- CQRS microservices, RBAC whiteboarding &amp; HR analytics</text>
+  <text x="474" y="285" fill="#94a3b8" font-family="monospace" font-size="11">FastAPI  |  Django  |  Flask  |  MongoDB  |  AWS S3  |  Docker</text>
+</svg>

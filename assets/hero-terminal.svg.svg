@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <rect x="4" y="4" width="892" height="222" rx="14" fill="#070b14" stroke="#1e293b" stroke-width="2" />
+  <rect x="4" y="4" width="892" height="5" rx="2" fill="#38bdf8" />
+
+  <circle cx="28" cy="28" r="6" fill="#ef4444" />
+  <circle cx="48" cy="28" r="6" fill="#f59e0b" />
+  <circle cx="68" cy="28" r="6" fill="#22c55e" />
+  <text x="92" y="33" fill="#94a3b8" font-family="monospace" font-size="13">chirag@production-node:~/backend-genai-architect</text>
+
+  <rect x="700" y="15" width="176" height="26" rx="13" fill="#064e3b" stroke="#10b981" stroke-width="1.2" />
+  <circle cx="716" cy="28" r="4.5" fill="#34d399" />
+  <text x="728" y="32" fill="#a7f3d0" font-family="monospace" font-size="11" font-weight="bold">IMMEDIATE JOINER</text>
+
+  <text x="26" y="84" fill="#f8fafc" font-family="sans-serif" font-size="36" font-weight="bold">CHIRAG GUPTA</text>
+  <rect x="285" y="58" width="126" height="25" rx="6" fill="#38bdf8" />
+  <text x="296" y="75" fill="#070b14" font-family="monospace" font-size="12" font-weight="bold">3.2+ YRS EXP</text>
+
+  <text x="26" y="112" fill="#94a3b8" font-family="sans-serif" font-size="14">Python Backend Architect  |  Hybrid RAG &amp; Agentic AI  |  Serverless Cloud ETL (GCP &amp; AWS)</text>
+
+  <line x1="26" y1="128" x2="874" y2="128" stroke="#1e293b" stroke-width="1.2" />
+
+  <text x="26" y="153" fill="#34d399" font-family="monospace" font-size="13">$ stack --inspect</text>
+  <text x="175" y="153" fill="#e2e8f0" font-family="monospace" font-size="12.5">FastAPI, Asyncio, LangGraph, ChromaDB, PostgreSQL, MongoDB, Redis, Pub/Sub, BigQuery</text>
+
+  <text x="26" y="179" fill="#34d399" font-family="monospace" font-size="13">$ principle --core</text>
+  <text x="185" y="179" fill="#e2e8f0" font-family="monospace" font-size="12.5">Deterministic fallbacks + strict guardrails + sub-second APIs over blind LLM calls</text>
+
+  <text x="26" y="205" fill="#34d399" font-family="monospace" font-size="13">$ ping chirag.gupta</text>
+  <text x="195" y="205" fill="#38bdf8" font-family="monospace" font-size="12.5">Jaipur, India  |  chirag1706gupta@gmail.com  |  linkedin.com/in/chiraggupta1706</text>
+</svg>
