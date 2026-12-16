@@ -12,7 +12,7 @@
   <a href="https://github.com/chirag876/EduLens-AI">
     <img src="https://img.shields.io/badge/Repo-EduLens--AI-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="EduLens-AI" />
   </a>
-  <a href="https://github.com/chirag876/SmartPDF">
+  <a href="https://github.com/chirag876/Smart-PDF-Extractor">
     <img src="https://img.shields.io/badge/Repo-SmartPDF-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="SmartPDF" />
   </a>
 </p>
